@@ -1,16 +1,28 @@
-## Hi there 👋
+# Mohammad Rihan
 
-<!--
-**Mohammadrihan-dev/mohammadrihan-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Developer focused on building RESTful APIs using ASP.NET Core.
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Computer Science student (4th year)
+- Currently a trainee
+- Passionate about Backend Development and Web APIs
+- Strong understanding of OOP, Data Structures, and Databases
+
+## 🚀 Tech Stack
+
+- C#
+- ASP.NET Core Web API
+- Entity Framework Core
+- SQL Server
+- REST API Design
+- Git & GitHub
+
+## 📚 Currently Working On
+
+- Building backend projects to strengthen real-world API design skills
+- Improving architecture, authentication, and database optimization knowledge
+
+## 📫 Contact
+
+- Location: Jordan
